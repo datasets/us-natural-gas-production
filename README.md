@@ -3,10 +3,10 @@ The US produced 116 billion cubic feet of natural gas a day in August 2026, the 
 ## What stands out
 
 - **Pennsylvania came from nowhere.** It produced less than 1 billion cubic feet a day in early 2010 and 13 billion five years later. It is now second to Texas, with 21 billion.
-- **New Mexico is now third.** It passed Oklahoma in 2022 and Louisiana in 2024, and has quadrupled its output since 2015.
-- **Texas is still far ahead**, with 38 billion cubic feet a day, 29% of US output in 2025.
-- **The Gulf has faded.** Federal waters produced almost 15 billion cubic feet a day in 1998 and now produce 2 billion.
-- **Less gas is wasted than in 2019.** Producers burned off or released 328 billion cubic feet in 2025, 0.7% of what came out of the wells. In 2019 it was 539 billion, or 1.3%.
+- **New Mexico is now third.** It overtook Oklahoma again in 2022 and Louisiana in 2024. Its output in September 2026 was four times the average of 2015.
+- **Texas is still far ahead**, with 38 billion cubic feet a day in September 2026, 30% of US output.
+- **The Gulf has faded.** Federal waters produced 14 billion cubic feet a day in 1998 and now produce 2 billion.
+- **Burning gas off peaked in 2019.** Producers burned off or released 539 billion cubic feet that year, 1.3% of what came out of the wells. In 2025 it was 328 billion, or 0.7%, but that is more than in 2022.
 
 ## Data
 
@@ -17,9 +17,10 @@ The US produced 116 billion cubic feet of natural gas a day in August 2026, the 
 
 - **Two measures of production.** Marketed production still holds propane, butane and other liquids. Dry gas is what is left for homes and power stations, about 9% less. State figures are marketed production, so they don't add up to the dry total.
 - **Sixteen states, not all.** The EIA groups the small producers as "other states", which we left out.
-- **State figures start in 1997.** Until 1996 the EIA counted part of the federal waters with Texas and Louisiana.
+- **State figures start in 1997.** Until 1996 the EIA counted part of the federal waters with Texas, Louisiana and Alabama.
+- **Pennsylvania moves in steps until 2014**, so single months from those years aren't exact.
 - **The newest months are estimates** and get revised.
-- **Gas burned or released is published once a year**, so it lags. It relies on what states and companies report.
+- **Gas burned or released is published once a year**, so it lags. It relies on what states report, some figures are missing at the source, and the EIA changed its method in 2011, so be careful with long comparisons.
 
 ## Source and licence
 

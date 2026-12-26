@@ -4,4 +4,4 @@
 
 Licence (https://www.eia.gov/about/copyrights_reuse.php): US government publications are in the public domain and not subject to copyright protection; the EIA asks to be credited with the date.
 
-Changes made: four of the US series put side by side; state figures started in 1997, because until 1996 the EIA counted part of the federal waters with Texas and Louisiana (https://www.eia.gov/dnav/ng/TblDefs/ng_prod_sum_tbldef2.asp); daily rates worked out from the days in each month. No other figure altered.
+Changes made: four of the US series put side by side; state figures started in 1997, because until 1996 the EIA counted part of the federal waters with Texas, Louisiana and Alabama (https://www.eia.gov/dnav/ng/TblDefs/ng_prod_sum_tbldef2.asp); daily rates worked out from the days in each month. No other figure altered.

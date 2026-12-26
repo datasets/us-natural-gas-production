@@ -88,7 +88,7 @@
           {
             "name": "burned_or_released_mmcf",
             "type": "integer",
-            "description": "Gas burned off (flared) or released into the air (vented) where it was produced, million cubic feet. From 1980; published once a year, so the newest months are blank."
+            "description": "Gas burned off (flared) or released into the air (vented) at wells and processing plants, million cubic feet. From 1980; published once a year, so the newest months are blank."
           }
         ]
       }
@@ -132,7 +132,7 @@
   "views": [
     {
       "name": "us",
-      "title": "The US produced a record 116 billion cubic feet of natural gas a day in August 2026",
+      "title": "US gas production has more than doubled since 2005, to 116 billion cubic feet a day in August 2026",
       "description": "Gas ready for use (dry gas), billion cubic feet a day, by month since 1997.",
       "resources": [
         "monthly"
