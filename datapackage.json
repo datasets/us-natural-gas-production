@@ -331,7 +331,7 @@
     {
       "name": "states",
       "title": "Pennsylvania went from almost no gas to second place in a few years. New Mexico is now third",
-      "description": "Marketed gas production of the four largest states, billion cubic feet a day, by month since 1997.",
+      "description": "Marketed gas production of the three largest states, billion cubic feet a day, by month since 1997.",
       "resources": [
         "by-state"
       ],
@@ -359,64 +359,6 @@
           }
         ],
         "layer": [
-          {
-            "transform": [
-              {
-                "filter": "datum.area == 'Louisiana'"
-              },
-              {
-                "filter": "isValid(datum.marketed_bcf_a_day) && datum.marketed_bcf_a_day !== ''"
-              },
-              {
-                "calculate": "toNumber(datum.marketed_bcf_a_day)*(1)",
-                "as": "v"
-              }
-            ],
-            "mark": {
-              "type": "line",
-              "strokeWidth": 1.6,
-              "color": "#8b929d"
-            },
-            "encoding": {
-              "x": {
-                "field": "d",
-                "type": "temporal",
-                "axis": {
-                  "title": "",
-                  "format": "%Y",
-                  "tickCount": 6,
-                  "grid": false
-                }
-              },
-              "y": {
-                "field": "v",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Billion cubic feet a day",
-                  "tickCount": 6,
-                  "format": "d"
-                },
-                "scale": {
-                  "zero": true,
-                  "nice": true
-                }
-              },
-              "tooltip": [
-                {
-                  "field": "d",
-                  "type": "temporal",
-                  "title": "Month",
-                  "format": "%B %Y"
-                },
-                {
-                  "field": "v",
-                  "type": "quantitative",
-                  "title": "Louisiana, billion cubic feet a day",
-                  "format": ".1f"
-                }
-              ]
-            }
-          },
           {
             "transform": [
               {
@@ -826,18 +768,17 @@
                 "as": "v"
               },
               {
-                "calculate": "'New Mexico ' + format(datum.v,'.0f')",
+                "calculate": "format(datum.v,'.0f')",
                 "as": "lab"
               }
             ],
             "mark": {
               "type": "text",
-              "fontSize": 12,
+              "fontSize": 13,
               "fontWeight": 600,
               "color": "#6b7280",
-              "align": "right",
-              "dx": 0,
-              "dy": -10
+              "align": "left",
+              "dx": 5
             },
             "encoding": {
               "x": {
@@ -872,28 +813,28 @@
           {
             "transform": [
               {
-                "filter": "datum.area == 'Louisiana'"
+                "filter": "datum.area == 'New Mexico'"
               },
               {
-                "filter": "datum.day == datum.last"
+                "filter": "datum.day == '2021-06-01'"
               },
               {
                 "calculate": "toNumber(datum.marketed_bcf_a_day)*(1)",
                 "as": "v"
               },
               {
-                "calculate": "'Louisiana ' + format(datum.v,'.0f')",
+                "calculate": "'New Mexico'",
                 "as": "lab"
               }
             ],
             "mark": {
               "type": "text",
-              "fontSize": 12,
+              "fontSize": 13,
               "fontWeight": 600,
               "color": "#6b7280",
-              "align": "right",
+              "align": "center",
               "dx": 0,
-              "dy": 16
+              "dy": 28
             },
             "encoding": {
               "x": {
